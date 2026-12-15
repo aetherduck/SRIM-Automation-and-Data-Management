@@ -1,0 +1,6 @@
+# Calculation results and the copied SRIM runtime
+outputs/
+
+# Python cache
+__pycache__/
+*.pyc

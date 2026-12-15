@@ -1,0 +1,6 @@
+target_id,layer_order,layer_name,layer_width_A,layer_density_g_cm3,layer_elements
+MoNbCrZrAl,1,Mo,1000,10.206,Mo:1.0
+MoNbCrZrAl,2,Nb,1000,8.57,Nb:1.0
+MoNbCrZrAl,3,Cr,1000,7.2,Cr:1.0
+MoNbCrZrAl,4,Zr,1000,6.49,Zr:1.0
+MoNbCrZrAl,5,Al,1000,2.702,Al:1.0
