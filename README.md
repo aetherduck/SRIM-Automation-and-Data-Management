@@ -82,3 +82,23 @@ python srim_batch_runner.py --runs-csv srim_runs.csv --target-csv target_layers.
 5. 保存后双击 BAT 文件运行。
 
 程序只使用 Python 自带库，不需要额外安装 pip 包。
+
+---
+
+## English Summary
+
+This is a Python script that runs batch SRIM-2008 TRIM calculations on Windows. You describe the multilayer target once in `target_layers.csv` and list ion species and energies in `srim_runs.csv`, one row per calculation. The script then writes `TRIM.IN` for each run, runs TRIM unattended in "Detailed full damage cascades" mode, and saves the output files of each run to their own folder under `outputs/`.
+
+**Requirements:** Windows, SRIM-2008, and Python 3 (standard library only).
+
+**Usage:** Close all SRIM/TRIM windows, then double-click `run_srim_batch.bat`, or run:
+
+```powershell
+python srim_batch_runner.py --runs-csv srim_runs.csv --target-csv target_layers.csv --srim-dir "C:\Program Files (x86)\SRIM" --output-dir outputs
+```
+
+Change `--srim-dir` to match your SRIM installation. The script copies SRIM into a temporary folder with an ASCII-only path (`%TEMP%\SRIM_BATCH_RUNTIME`) and runs it from there, so the original SRIM installation is never modified. Layer thickness is given in Å and density in g/cm³. Element symbols must be listed in the `ATOMIC` table in `srim_batch_runner.py`. To use other elements, add them there with their atomic number and mass.
+
+SRIM is software by J. F. Ziegler (http://www.srim.org). It is not included in this repository and must be installed separately.
+
+Released under the MIT License.
